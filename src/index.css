@@ -1,0 +1,56 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Public Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Primary Deep Navy Blue scale (mapped to existing structural token slots) */
+  --color-forest-950: #061529;
+  --color-forest-900: #0b1f3a;
+  --color-forest-800: #12315c;
+  --color-forest-700: #1d4c8a;
+  --color-forest-200: #c3d7ee;
+  --color-forest-100: #e3eef9;
+  --color-forest-50: #f1f6fc;
+
+  /* Accent Bright Sky / Azure Blue scale */
+  --color-gold-900: #0c4a6e;
+  --color-gold-800: #075985;
+  --color-gold-700: #0369a1;
+  --color-gold-600: #0284c7;
+  --color-gold-500: #38bdf8;
+  --color-gold-400: #7dd3fc;
+  --color-gold-200: #bae6fd;
+  --color-gold-100: #e0f2fe;
+  --color-gold-50: #f0f9ff;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-sans);
+    background-color: #f4f8fc;
+    color: #0b1f3a;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #ffffff !important;
+  }
+}
